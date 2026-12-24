@@ -80,7 +80,7 @@ target: never collapse whitespace, dissolve a list into a paragraph, or drop a c
   percentage from the literature or a date. Kittiwake's constructed savings (20.1 true, 21.5 calibrated
   twin, 23.9 design twin) are fine, labelled constructed.
 - Citations as the map's appendix: body/author and year; paywalled standards say "reported".
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to English words; no Chinese terms.
 - NO company names, vendor names, platform or product names, prices, market sizes, named buildings or
   incidents, or roadmaps. Name research by author/body and year. Not legal or compliance advice. Not
